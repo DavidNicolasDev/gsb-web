@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="138.91854213354432" y2="590.8846518073248" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#164e63"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="55"/></filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g filter="url(#blur)" opacity="0.55">
+    <circle cx="500" cy="500" r="170" fill="#ffffff"/>
+    <circle cx="150" cy="150" r="150" fill="#0b1620"/>
+    <circle cx="680" cy="150" r="120" fill="#67e8f9"/>
+  </g>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <g transform="translate(400 300) scale(1.5)"><g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M-90 10 L-30 -40 L20 -10"/><path d="M90 10 L30 -40 L-20 -10"/>
+    <circle cx="0" cy="-10" r="14" fill="#fff" stroke="none"/>
+  </g></g>
+</svg>

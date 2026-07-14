@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="751.7540966287268" y2="205.21208599540122" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#0e2a2c"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="55"/></filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g filter="url(#blur)" opacity="0.55">
+    <circle cx="700" cy="450" r="180" fill="#ffffff"/>
+    <circle cx="80" cy="90" r="130" fill="#0b1620"/>
+    <circle cx="380" cy="80" r="100" fill="#67e8f9"/>
+  </g>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <g transform="translate(400 300) scale(1.5)"><g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M-70 60 L-70 -20 L20 -50 L20 30"/><circle cx="-80" cy="60" r="18"/><circle cx="10" cy="30" r="18"/>
+  </g></g>
+</svg>

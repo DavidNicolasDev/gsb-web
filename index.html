@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSB — Actividades que transforman comunidades</title>
+<meta name="description" content="Descubre las actividades, talleres, eventos y programas que realizamos en GSB. Fotos, videos e historias de impacto real.">
+<meta name="theme-color" content="#0d9488">
+
+<!-- Open Graph -->
+<meta property="og:title" content="GSB — Actividades que transforman comunidades">
+<meta property="og:description" content="Talleres, eventos, deporte, cultura y voluntariado. Conoce todo lo que hacemos.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect rx=%2222%22 width=%22100%22 height=%22100%22 fill=%22%230d9488%22/><text x=%2250%22 y=%2266%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22 font-weight=%22700%22>G</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============ BOTÓN SALTAR AL CONTENIDO (accesibilidad) ============ -->
+<a href="#inicio" class="skip-link">Saltar al contenido</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="#inicio" class="brand">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="34" height="34">
+          <circle cx="24" cy="24" r="24" fill="url(#gradLogo)"/>
+          <path d="M14 26c2-8 8-13 16-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M34 22c-2 8-8 13-16 12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+          <defs>
+            <linearGradient id="gradLogo" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2dd4bf"/>
+              <stop offset="1" stop-color="#0d9488"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand__text">GSB</span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Navegación principal">
+      <ul class="nav__list">
+        <li><a href="#inicio" class="nav__link active">Inicio</a></li>
+        <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+        <li><a href="#actividades" class="nav__link">Actividades</a></li>
+        <li><a href="#galeria" class="nav__link">Galería</a></li>
+        <li><a href="#testimonios" class="nav__link">Testimonios</a></li>
+        <li><a href="#contacto" class="nav__link">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <a href="#contacto" class="btn btn--primary btn--sm">Únete ahora</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__bg">
+    <img src="assets/img/hero.svg" alt="Ilustración de personas participando en una actividad comunitaria" loading="eager">
+    <div class="hero__overlay"></div>
+    <div class="hero__mesh" aria-hidden="true"></div>
+  </div>
+
+  <div class="container hero__content">
+    <p class="eyebrow reveal" data-reveal>
+      <span class="eyebrow__dot"></span> Más de 8 años generando impacto
+    </p>
+    <h1 class="hero__title reveal" data-reveal>
+      Actividades que <span class="text-gradient">conectan</span><br>
+      personas y transforman <span class="underline-swirl">comunidades</span>
+    </h1>
+    <p class="hero__subtitle reveal" data-reveal>
+      Talleres, eventos, deporte, cultura y voluntariado. Descubre en imágenes y video
+      todo lo que hacemos día a día — y súmate al movimiento.
+    </p>
+    <div class="hero__cta reveal" data-reveal>
+      <a href="#actividades" class="btn btn--primary btn--lg">
+        Ver actividades
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="btn btn--ghost btn--lg" id="playHeroVideo" type="button">
+        <span class="play-dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        Ver video
+      </button>
+    </div>
+
+    <div class="hero__stats reveal" data-reveal>
+      <div class="hero__stat">
+        <strong data-counter="520">0</strong><span>+ Actividades</span>
+      </div>
+      <div class="hero__stat">
+        <strong data-counter="12400">0</strong><span>+ Personas</span>
+      </div>
+      <div class="hero__stat">
+        <strong data-counter="48">0</strong><span>Aliados</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#nosotros" class="hero__scroll" aria-label="Desplázate hacia abajo">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============ MARQUEE DE ALIADOS ============ -->
+<div class="marquee" aria-label="Colaboran con nosotros">
+  <div class="marquee__track">
+    <span>Fundación Horizonte</span><span>•</span>
+    <span>Red Comunitaria</span><span>•</span>
+    <span>Vive Cultura</span><span>•</span>
+    <span>ImpactoLocal</span><span>•</span>
+    <span>ManosUnidas</span><span>•</span>
+    <span>Espacio Verde</span><span>•</span>
+    <span>Fundación Horizonte</span><span>•</span>
+    <span>Red Comunitaria</span><span>•</span>
+    <span>Vive Cultura</span><span>•</span>
+    <span>ImpactoLocal</span><span>•</span>
+    <span>ManosUnidas</span><span>•</span>
+    <span>Espacio Verde</span><span>•</span>
+  </div>
+</div>
+
+<!-- ============ NOSOTROS ============ -->
+<section class="section about" id="nosotros">
+  <div class="container about__grid">
+    <div class="about__media reveal" data-reveal>
+      <div class="about__collage">
+        <img class="about__img about__img--main" src="assets/img/about-main.svg" alt="Ilustración del equipo de GSB colaborando en un taller">
+        <img class="about__img about__img--small" src="assets/img/about-small.svg" alt="Ilustración de voluntarios trabajando en equipo">
+        <div class="about__badge">
+          <strong>8+</strong>
+          <span>años de<br>trayectoria</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about__content">
+      <p class="section-eyebrow reveal" data-reveal>Quiénes somos</p>
+      <h2 class="section-title reveal" data-reveal>
+        Creamos espacios donde <span class="text-gradient">las ideas se convierten en acción</span>
+      </h2>
+      <p class="section-text reveal" data-reveal>
+        En GSB diseñamos y ejecutamos actividades pensadas para acercar personas,
+        impulsar aprendizajes y fortalecer comunidades. Cada evento, taller o programa
+        nace de escuchar lo que la gente necesita.
+      </p>
+
+      <ul class="check-list reveal" data-reveal>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> Equipo multidisciplinario y cercano</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> Actividades para todas las edades</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> Alianzas con organizaciones locales</li>
+      </ul>
+
+      <a href="#actividades" class="link-arrow reveal" data-reveal>
+        Conoce todas nuestras actividades
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACTIVIDADES ============ -->
+<section class="section activities" id="actividades">
+  <div class="container">
+    <div class="section-head reveal" data-reveal>
+      <p class="section-eyebrow">Lo que hacemos</p>
+      <h2 class="section-title">Nuestras <span class="text-gradient">actividades</span></h2>
+      <p class="section-text">
+        Un vistazo a los programas que realizamos durante todo el año, diseñados para
+        aprender, compartir y crecer en comunidad.
+      </p>
+    </div>
+
+    <div class="bento reveal" data-reveal>
+
+      <article class="card card--lg">
+        <img src="assets/img/activity-workshops.svg" alt="Ilustración de un taller creativo en curso" loading="lazy">
+        <div class="card__overlay"></div>
+        <div class="card__body">
+          <span class="card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          </span>
+          <h3>Talleres creativos</h3>
+          <p>Arte, manualidades y expresión para todas las edades, guiados por facilitadores expertos.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/activity-events.svg" alt="Ilustración de personas en una reunión comunitaria" loading="lazy">
+        <div class="card__overlay"></div>
+        <div class="card__body">
+          <span class="card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <h3>Eventos comunitarios</h3>
+          <p>Encuentros abiertos para fortalecer vínculos entre vecinos y organizaciones.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/activity-volunteer.svg" alt="Ilustración de un grupo de voluntarios" loading="lazy">
+        <div class="card__overlay"></div>
+        <div class="card__body">
+          <span class="card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+          </span>
+          <h3>Voluntariado</h3>
+          <p>Programas de apoyo social donde cada persona puede aportar su tiempo y talento.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/activity-sport.svg" alt="Ilustración de una actividad deportiva grupal" loading="lazy">
+        <div class="card__overlay"></div>
+        <div class="card__body">
+          <span class="card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 0 1 0 20M2 12h20M4 7c2.5 2 13.5 2 16 0M4 17c2.5-2 13.5-2 16 0"/></svg>
+          </span>
+          <h3>Deporte y bienestar</h3>
+          <p>Actividad física recreativa y formativa para promover hábitos saludables.</p>
+        </div>
+      </article>
+
+      <article class="card card--lg">
+        <img src="assets/img/activity-culture.svg" alt="Ilustración de un festival cultural con público" loading="lazy">
+        <div class="card__overlay"></div>
+        <div class="card__body">
+          <span class="card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </span>
+          <h3>Cultura y arte</h3>
+          <p>Festivales, música y muestras artísticas que celebran la identidad local.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/activity-training.svg" alt="Ilustración de una capacitación práctica" loading="lazy">
+        <div class="card__overlay"></div>
+        <div class="card__body">
+          <span class="card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+          </span>
+          <h3>Capacitaciones</h3>
+          <p>Formación práctica en habilidades técnicas y sociales para el desarrollo personal.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMPACTO / STATS ============ -->
+<section class="impact">
+  <div class="impact__mesh" aria-hidden="true"></div>
+  <div class="container impact__grid reveal" data-reveal>
+    <div class="impact__stat">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+      <strong data-counter="520">0</strong>
+      <span>Actividades realizadas</span>
+    </div>
+    <div class="impact__stat">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <strong data-counter="12400">0</strong>
+      <span>Personas impactadas</span>
+    </div>
+    <div class="impact__stat">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+      <strong data-counter="48">0</strong>
+      <span>Organizaciones aliadas</span>
+    </div>
+    <div class="impact__stat">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <strong data-counter="8">0</strong>
+      <span>Años de trayectoria</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERÍA ============ -->
+<section class="section gallery" id="galeria">
+  <div class="container">
+    <div class="section-head reveal" data-reveal>
+      <p class="section-eyebrow">Momentos reales</p>
+      <h2 class="section-title">Nuestra <span class="text-gradient">galería</span></h2>
+      <p class="section-text">Fotos y video de nuestras actividades más recientes.</p>
+    </div>
+
+    <div class="gallery__grid reveal" data-reveal>
+      <button class="gallery__item gallery__item--video" data-lightbox-video="placeholder" data-caption="Resumen: un día de actividades GSB — reemplaza este marcador con tu video real (MP4 o embed de YouTube/Vimeo)." type="button">
+        <img src="assets/img/gallery-video.svg" alt="Miniatura del video resumen de actividades">
+        <span class="gallery__play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="gallery__label">Video: un día en GSB</span>
+      </button>
+
+      <button class="gallery__item" data-lightbox-img="assets/img/gallery-team.svg" data-caption="Celebrando logros en equipo" type="button">
+        <img src="assets/img/gallery-team.svg" alt="Ilustración del equipo celebrando" loading="lazy">
+        <span class="gallery__label">Celebrando en equipo</span>
+      </button>
+
+      <button class="gallery__item" data-lightbox-img="assets/img/gallery-outdoor.svg" data-caption="Actividad al aire libre" type="button">
+        <img src="assets/img/gallery-outdoor.svg" alt="Ilustración de un grupo al aire libre" loading="lazy">
+        <span class="gallery__label">Actividad al aire libre</span>
+      </button>
+
+      <button class="gallery__item" data-lightbox-img="assets/img/gallery-talk.svg" data-caption="Conferencia y charlas" type="button">
+        <img src="assets/img/gallery-talk.svg" alt="Ilustración de público en una charla" loading="lazy">
+        <span class="gallery__label">Charlas y conferencias</span>
+      </button>
+
+      <button class="gallery__item" data-lightbox-img="assets/img/gallery-handson.svg" data-caption="Manos a la obra en taller" type="button">
+        <img src="assets/img/gallery-handson.svg" alt="Ilustración de manos trabajando en un taller" loading="lazy">
+        <span class="gallery__label">Manos a la obra</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIOS ============ -->
+<section class="section testimonials" id="testimonios">
+  <div class="container">
+    <div class="section-head reveal" data-reveal>
+      <p class="section-eyebrow">Voces de la comunidad</p>
+      <h2 class="section-title">Lo que dicen de <span class="text-gradient">nosotros</span></h2>
+    </div>
+
+    <div class="carousel reveal" data-reveal>
+      <div class="carousel__track" id="carouselTrack">
+        <figure class="testimonial">
+          <svg class="testimonial__quote" width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7c-2.5 2-4 5-4 8a3 3 0 1 0 3-3c0-3 1-5 3-6zM17 7c-2.5 2-4 5-4 8a3 3 0 1 0 3-3c0-3 1-5 3-6z"/></svg>
+          <blockquote>"Participar en los talleres de GSB cambió por completo la forma en que veo mi comunidad. El equipo es cercano y cada actividad está bien organizada."</blockquote>
+          <figcaption>
+            <img src="assets/img/avatar-1.svg" alt="">
+            <div><strong>Mariana López</strong><span>Voluntaria desde 2022</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <svg class="testimonial__quote" width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7c-2.5 2-4 5-4 8a3 3 0 1 0 3-3c0-3 1-5 3-6zM17 7c-2.5 2-4 5-4 8a3 3 0 1 0 3-3c0-3 1-5 3-6z"/></svg>
+          <blockquote>"Llevamos dos años aliados con GSB y el impacto en jóvenes de la zona es evidente. Profesionalismo y calidez humana en cada evento."</blockquote>
+          <figcaption>
+            <img src="assets/img/avatar-2.svg" alt="">
+            <div><strong>Carlos Restrepo</strong><span>Fundación Horizonte</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <svg class="testimonial__quote" width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7c-2.5 2-4 5-4 8a3 3 0 1 0 3-3c0-3 1-5 3-6zM17 7c-2.5 2-4 5-4 8a3 3 0 1 0 3-3c0-3 1-5 3-6z"/></svg>
+          <blockquote>"Mis hijos esperan cada mes las actividades culturales. Es un espacio seguro, creativo y muy bien pensado para todas las edades."</blockquote>
+          <figcaption>
+            <img src="assets/img/avatar-3.svg" alt="">
+            <div><strong>Daniela Pérez</strong><span>Madre de familia</span></div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="carousel__controls">
+        <button id="prevTestimonial" class="carousel__btn" aria-label="Testimonio anterior">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="carousel__dots" id="carouselDots"></div>
+        <button id="nextTestimonial" class="carousel__btn" aria-label="Siguiente testimonio">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner reveal" data-reveal>
+  <div class="container cta-banner__inner">
+    <div>
+      <h2>¿Listo para vivir la experiencia GSB?</h2>
+      <p>Súmate como voluntario, participa en una actividad o alía tu organización con nosotros.</p>
+    </div>
+    <a href="#contacto" class="btn btn--white btn--lg">Quiero participar</a>
+  </div>
+</section>
+
+<!-- ============ CONTACTO / FOOTER ============ -->
+<footer class="footer" id="contacto">
+  <div class="container footer__grid">
+    <div class="footer__col footer__brand">
+      <a href="#inicio" class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34">
+            <circle cx="24" cy="24" r="24" fill="url(#gradLogo2)"/>
+            <path d="M14 26c2-8 8-13 16-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M34 22c-2 8-8 13-16 12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+            <defs>
+              <linearGradient id="gradLogo2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2dd4bf"/>
+                <stop offset="1" stop-color="#0d9488"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__text">GSB</span>
+      </a>
+      <p>Diseñamos actividades que acercan personas y fortalecen comunidades, todo el año.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 20l1.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#actividades">Actividades</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Actividades</h4>
+      <ul>
+        <li><a href="#actividades">Talleres creativos</a></li>
+        <li><a href="#actividades">Eventos comunitarios</a></li>
+        <li><a href="#actividades">Voluntariado</a></li>
+        <li><a href="#actividades">Deporte y bienestar</a></li>
+        <li><a href="#actividades">Cultura y arte</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col footer__newsletter">
+      <h4>Mantente informado</h4>
+      <p>Recibe novedades de nuestras próximas actividades.</p>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" required placeholder="tu@correo.com" aria-label="Correo electrónico">
+        <button type="submit" aria-label="Suscribirme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+      <p class="newsletter-msg" id="newsletterMsg" aria-live="polite"></p>
+
+      <div class="footer__contact-info">
+        <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 2 2Z"/></svg> +57 300 000 0000</p>
+        <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><path d="M2 6h20v12H2z"/></svg> hola@gsb.org</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>© <span id="year"></span> GSB. Todos los derechos reservados.</p>
+      <p class="footer__credit">Maqueta de diseño — contenido de ejemplo</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ ELEMENTOS FLOTANTES ============ -->
+<a href="#" class="whatsapp-float" aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 20l1.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba" type="button">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <div class="lightbox__content" id="lightboxContent"></div>
+  <p class="lightbox__caption" id="lightboxCaption"></p>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
